@@ -1,0 +1,293 @@
+.Hero{
+    width: 80%;
+}
+.Hero-container{
+    margin: auto;
+    font-size: x-large;
+    margin-left: 300px;
+}
+.Hero-contant{
+    margin-bottom: 60px;
+    margin-right:100px ;
+}
+div img{
+    width: 100%;
+}
+.card{
+    width: 40%;
+    float: left;
+}
+img{
+    border-radius: 25px;
+   margin-top: 35px;
+   margin-left: 80px;
+}
+.btn-1{
+    color: white;
+    background-color: black;
+    padding: 16px 36px 16px 36px;
+    border-radius:10px ;
+}
+.btn-2{
+    color: black;
+    background-color: transparent;
+    padding: 16px 36px 16px 36px;
+    border-radius:10px ;
+}
+.clear{
+    clear: left;
+}
+
+.Why-ChooseUs{
+    width: 90%;
+    margin: auto;
+}
+.title{
+    text-align: center;
+}
+.cards{
+    width: 30%;
+     margin: auto;
+     margin-left: 40px;
+     float: left;
+     text-align: center;
+}
+.a-card{
+    width: 50px;
+    height: 50px;
+    background-color: blue;
+    margin: auto;
+    padding: 20px 20px 16px 20px;
+    border-radius: 10px;
+}
+.choose-a{
+    background-color: lightblue;
+    border-radius: 25px;
+}
+.aa-card{
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    margin: auto;
+    border-radius: 5px;
+}
+.b-card{
+    width: 50px;
+    height: 50px;
+    background-color: green;
+    margin: auto;
+      padding: 20px 20px 16px 20px;
+    border-radius: 10px;
+}
+.choose-b{
+    background-color: darkkhaki;
+    border-radius: 25px;
+    margin-left: 10px;
+}
+.bb-card{
+    background-color: white;
+     width: 30px;
+    height: 30px;
+    margin: auto;
+    border-radius: 25px;
+}
+.c-card{
+     width: 50px;
+    height: 50px;
+    background-color: blueviolet;
+    margin: auto;
+      padding: 20px 20px 16px 20px;
+    border-radius: 10px;
+}
+.choose-c{
+     background-color: lavender;
+    border-radius: 25px;
+    padding-bottom: 15px;
+    margin-left: 10px;
+}
+.cc-card{
+    background-color: white;
+     width: 30px;
+    height: 30px;
+    margin: auto;
+    border-radius: 2px;
+}
+#image{
+    width: 45%;
+    margin-top: 20px;
+}
+.ben{
+    float: left;
+}
+.benifite-contant{
+    margin-left: 150px;
+}
+.h2{
+    margin-bottom: 30px;
+    margin-top: 60px;
+}
+.fit-1{
+    width: 5px;
+    height: 70px;
+    background-color: black;
+}
+.fits{
+    margin-left: 40px;
+}
+.fit{
+    float: left;
+}
+.Testmonials{
+    width: 100%;
+    padding-bottom: 40px;
+    background-color: gainsboro;
+}
+.t-title{
+    text-align: center;
+}
+.review{
+    width: 30%;
+    float: left;
+    margin-left: 25px;
+}
+.r-img{
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    margin: auto;
+}
+.t-img{
+    float: left;
+}
+.h3{
+    margin-left: 10px;
+}
+.p{
+    text-align: center;
+}
+.t-img,.span{
+    padding: 10px 5px;
+}
+.a-review{
+    background-color: azure;
+    border-radius: 25px;
+}
+.b-review{
+    background-color: beige;
+    border-radius: 25px;
+}
+.c-review{
+    background-color: honeydew;
+    border-radius: 25px;
+}
+.statices{
+    width: 70%;
+    height: 80px;
+    background-color: lightblue;
+    border-radius: 15px;
+    margin: auto;
+    margin-top: 10px;
+}
+.state{
+    text-align: center;
+      width: 15%;
+      float: left;
+      padding-left: 55px;
+}
+.Membership-form{
+    width: 60%;
+    margin: auto;
+}
+.Member-title{
+    text-align: center;
+}
+.Form{
+    background-color: ghostwhite;
+    border-radius: 25px;
+    padding-bottom: 30px;
+    
+}
+.form-group{
+    margin: auto;
+}
+.link,.paragraph,.form-group{
+    text-align: center;
+}
+.link{
+    margin: auto;
+    margin-top: 10px;
+    width: 90%;
+    height: 50px;
+    background-color: black;
+    padding-top: 20px;
+    border-radius: 15px;
+}
+.input-2,.input-3,.input-4,.select{
+     width: 90%;
+     height: 50px;
+     border-radius: 10px;
+     margin-left: 50px;
+}
+.email,.number,.member-ship,.fitness-goels{
+    margin-left: 55px;
+}
+.input{
+     width: 80%;
+     height: 50px;
+     border-radius: 10px;
+     margin-left: 40px;
+}
+.label{
+    padding-right: 300px;
+    margin-left: 60px;
+}
+.form-group{
+    float: left;
+    padding-bottom: 20px;
+    margin-top: 20px;
+}
+.padding{
+    padding-bottom: 20px;
+}
+a {
+  text-decoration: none;
+    margin-right: 5px;
+}
+.Footer{
+    width: 80%;
+    background-color: darkgray;
+    margin: auto;
+    padding-bottom: 45px;
+}
+.fitcore{
+    width: 40%;
+    padding-left: 40px;
+    font-size: large;
+}
+.quicklinks,.contact{
+    width: 20%;
+    font-size: large;
+    padding-left: 80px;
+}
+.quicklinks{
+    padding-left: 100px;
+}
+.head{
+    float: left;
+}
+.line{
+    width: 90%;
+    height: 1px;
+    background-color: black;
+    margin: auto;
+}
+.copy{
+    padding-left: 50px;
+}
+.copy-link{
+    padding-top: 15px;
+    padding-left: 460px;
+}
+.copy,.copy-link{
+    float: left;
+}
